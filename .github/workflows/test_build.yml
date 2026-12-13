@@ -17,7 +17,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      NDK_VERSION: '30.0.16248370'
+      NDK_VERSION: '31.0.16996043-beta1'
 
     steps:
     - name: Checkout code
