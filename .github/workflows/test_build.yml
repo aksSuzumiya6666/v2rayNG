@@ -83,7 +83,7 @@ jobs:
     - name: Setup Java
       uses: actions/setup-java@v6
       with:
-        distribution: 'temurin'
+        distribution: 'zulu'
         java-version: '27'
 
     - name: Decode Keystore
