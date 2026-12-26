@@ -80,6 +80,9 @@ android {
         sourceCompatibility = JavaVersion.VERSION_25
         targetCompatibility = JavaVersion.VERSION_25
     }
+    kotlinOptions {
+        jvmTarget = "25"
+    }
 
     buildFeatures {
         buildConfig = true
